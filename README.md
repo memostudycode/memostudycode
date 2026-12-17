@@ -56,7 +56,7 @@ I write about AI and GPU computing, developer tools, cloud workflows, and lesson
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=memostudycode&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=00000000" alt="GitHub profile statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=memostudycode&layout=compact&hide_border=true&theme=tokyonight&bg_color=00000000&langs_count=8" alt="Most used programming languages on GitHub" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=memostudycode&theme=tokyo-night&hide_border=true&bg_color=00000000&area=true" alt="GitHub contribution activity graph" width="95%" />
+<img src="https://ghchart.rshah.org/4F46E5/memostudycode" alt="GitHub contribution activity graph" width="95%" />
 
 </div>
 
