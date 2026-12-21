@@ -4,7 +4,7 @@
 
 [![Typing intro](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+useful+things+and+learning+in+public;Exploring+machine+learning+%26+LLM+systems;Computer+Science+undergraduate+%7C+Embedded+Systems;AMD+ROCm+Certified+Associate)](https://git.io/typing-svg)
 
-[![Website](https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pizzafeastbuddies.github.io/williamleong.github.io/)
+[![Website](https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=yellow)](https://memostudycode.github.io/williamleong.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/memostudycode)
 [![Email](https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:williamleongexclusive@gmail.com)
 [![CV](https://img.shields.io/badge/Read_my_CV-4F46E5?style=for-the-badge&logo=readthedocs&logoColor=white)](https://pizzafeastbuddies.github.io/williamleong.github.io/cv/)
