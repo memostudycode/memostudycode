@@ -67,3 +67,11 @@ I write about AI and GPU computing, developer tools, cloud workflows, and lesson
 <img src="https://komarev.com/ghpvc/?username=memostudycode&style=flat-square&color=4F46E5&label=Profile+visitors" alt="Profile visitor count" />
 
 </div>
+
+## 💬 Let's Connect
+
+- "memostudycode – Discussions" (https://github.com/memostudycode/memostudycode/discussions)
+- "millionleon – Discussions" (https://github.com/millionleon/millionleon/discussions)
+
+Feel free to leave a comment and connect with me!
+
